@@ -5,6 +5,10 @@ and work your way up to defeating NULL.
 
 Simple to play. Difficult to master.
 
+## Play Now
+
+🎮 [Play NULL - Chess](https://null-chess.vercel.app/)
+
 ## Features
 
 - Multiple AI difficulty levels
@@ -22,7 +26,7 @@ Simple to play. Difficult to master.
 - JavaScript
 - SVG
 
-## How to Play
+## Run Locally
 
 Just download index.html and open it in your browser.
 
@@ -36,11 +40,13 @@ something cool of your own.
 Just be chill about it.
 
 - Give credit where it's due.
-- Please don't claim this project as your own.
+- Don't claim this project as your own.
 - Please don't redeploy an identical copy under a different URL.
-- If you're building something inspired by it, add your own creativity.
-- Don't attempt to claim copyright over the original project.
+- Add your own creativity if you're building something inspired by it.
+- Respect the original creator's work and ownership.
 
 Happy coding and good luck defeating NULL.
 
-© NULL - Chess. Original rights reserved.
+---
+
+© NULL - Chess. All rights reserved.
